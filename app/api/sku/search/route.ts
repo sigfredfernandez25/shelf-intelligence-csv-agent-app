@@ -1,0 +1,1 @@
+import { NextResponse } from 'next/server'; import { searchSkus } from '../../../../src/lib/agents'; export async function GET(request:Request){const {searchParams}=new URL(request.url);return NextResponse.json(searchSkus(searchParams.get('storeId')||'S001',searchParams.get('q')||''))}

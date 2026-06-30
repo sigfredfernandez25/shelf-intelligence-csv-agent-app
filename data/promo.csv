@@ -1,0 +1,5 @@
+promoId,storeId,skuId,itemName,promoName,startDate,endDate,regularPrice,promoPrice,expectedUpliftPercent
+PROMO-001,S001,SKU001,Chips A,Chips A Weekend Saver,2026-06-20,2026-07-05,2.49,1.79,70
+PROMO-002,S002,SKU003,Soda A,Soda A Bundle Deal,2026-06-15,2026-07-02,1.99,1.39,55
+PROMO-003,S003,SKU008,Coffee A,Coffee A Morning Promo,2026-06-24,2026-07-10,7.99,6.49,28
+PROMO-004,ALL,SKU010,Tissue A,Household Essentials,2026-06-10,2026-06-30,5.49,4.79,22

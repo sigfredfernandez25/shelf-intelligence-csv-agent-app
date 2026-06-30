@@ -1,0 +1,1 @@
+import { NextResponse } from 'next/server'; import { createSub } from '../../../../src/lib/agents'; export async function POST(request:Request){return NextResponse.json(createSub(await request.json()))}

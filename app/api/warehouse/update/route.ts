@@ -1,0 +1,1 @@
+import { NextResponse } from 'next/server'; import { updateWarehouse } from '../../../../src/lib/agents'; export async function POST(request:Request){try{return NextResponse.json(updateWarehouse(await request.json()))}catch(e:any){return NextResponse.json({error:e.message},{status:404})}}

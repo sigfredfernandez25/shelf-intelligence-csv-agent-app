@@ -1,0 +1,1 @@
+import { NextResponse } from 'next/server'; import { appendSale } from '../../../../src/lib/agents'; export async function POST(request:Request){return NextResponse.json(appendSale(await request.json()))}

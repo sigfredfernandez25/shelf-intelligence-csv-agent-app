@@ -1,0 +1,17 @@
+openapi: 3.0.1
+info:
+  title: Shelf Intelligence CSV Agent API v5
+  version: 5.0.0
+servers:
+  - url: https://your-domain.vercel.app
+paths:
+  /api/dashboard: { get: { operationId: getDashboardFromCsvV5, summary: Compute dashboard, alerts, auto tasks, top risks, top sellers, mobile tasks, census, and POS reconciliation } }
+  /api/sku/search: { get: { operationId: searchSkusFromCsv, summary: Search SKUs } }
+  /api/sku: { get: { operationId: getSkuFlowFromCsv, summary: Get SKU forecast, recommendation, and decision explanation } }
+  /api/tasks: { post: { operationId: requestReplenishmentTask, summary: Create replenishment task; auto-approved if shelf critical and warehouse has stock } }
+  /api/tasks/substitute: { post: { operationId: requestSubstitutionTask, summary: Create pending substitution task requiring manager approval } }
+  /api/tasks/approve: { post: { operationId: approveOrRejectTask, summary: Approve or reject substitution task } }
+  /api/tasks/complete: { post: { operationId: completeApprovedTask, summary: Complete approved task and update shelf/warehouse/task CSVs } }
+  /api/pos/sale: { post: { operationId: appendPosSaleAndReconcile, summary: Append sale and reconcile shelf/warehouse } }
+  /api/planogram: { get: { operationId: getPlanogramBlueprint, summary: Return planned planogram and temporary substitution overlay } }
+  /api/agent/test: { get: { operationId: runAgentTests, summary: Run agent health tests } }

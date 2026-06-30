@@ -1,0 +1,3 @@
+taskId,storeId,skuId,itemName,taskType,quantity,priority,status,assignedTo,requestedAction,substituteSkuId,substituteItemName,managerDecision,notes,createdAt,updatedAt
+TASK-0001,S001,SKU001,Chips A,SUBSTITUTION,10,HIGH,PENDING_APPROVAL,Store Associate,Promo item almost OOS and warehouse stock is zero. Substitute Chips A with Chips B.,SKU002,Chips B,PENDING,Agent replacement suggestion because warehouse stock is 0,2026-06-30T09:30:00,2026-06-30T09:30:00
+TASK-0002,S002,SKU003,Soda A,REPLENISHMENT,25,HIGH,APPROVED,Store Associate,High selling item today. Replenish Soda A from warehouse.,,,AUTO_APPROVED,High selling item replenishment scenario,2026-06-30T09:45:00,2026-06-30T10:00:00

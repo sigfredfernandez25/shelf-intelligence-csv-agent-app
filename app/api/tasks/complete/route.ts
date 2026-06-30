@@ -1,0 +1,1 @@
+import { NextResponse } from 'next/server'; import { complete } from '../../../../src/lib/agents'; export async function POST(request:Request){try{return NextResponse.json(complete(await request.json()))}catch(e:any){return NextResponse.json({error:e.message},{status:400})}}

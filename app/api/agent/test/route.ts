@@ -1,0 +1,1 @@
+import { NextResponse } from 'next/server'; import { tests } from '../../../../src/lib/agents'; export async function GET(request:Request){const {searchParams}=new URL(request.url);return NextResponse.json(tests(searchParams.get('storeId')||'S001'))}
